@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giao diện Món Ăn Nổi Bật</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f2f5;
+            display: flex;
+            justify-content: center;
+            padding: 40px 20px;
+            margin: 0;
+        }
+
+        .main-container {
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 12px;
+            max-width: 1000px;
+            width: 100%;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #333;
+        }
+
+        /* Container chính sử dụng Flexbox */
+        .food-grid {
+            display: flex;
+            flex-wrap: wrap; /* Tự động xuống dòng khi màn hình hẹp */
+            gap: 20px;
+        }
+
+        /* Style chung cho Card món ăn */
+        .card {
+            background: #fff;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Hiệu ứng hover nhẹ */
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover; /* Hình ảnh không bị méo */
+        }
+
+        .card-info {
+            padding: 15px;
+            text-align: center;
+        }
+
+        .card-info h3 {
+            margin: 0;
+            font-size: 16px;
+            color: #222;
+        }
+
+        .card-info p {
+            margin: 8px 0 0;
+            color: #b8860b; /* Màu vàng đồng cho giá tiền */
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        /* Tỷ lệ cột theo yêu cầu hình ảnh cuối */
+        .mon-big {
+            flex: 0 0 calc(60% - 14px); /* Chiếm 60% chiều rộng */
+        }
+
+        .mon-small {
+            flex: 0 0 calc(20% - 14px); /* Chiếm 20% mỗi cột */
+        }
+
+        /* Responsive: Khi màn hình nhỏ, các món tự dàn đều */
+        @media (max-width: 768px) {
+            .mon-big, .mon-small {
+                flex: 0 0 calc(50% - 10px);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .mon-big, .mon-small {
+                flex: 0 0 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main-container">
+        <h2>Món Nổi Bật Hôm Nay</h2>
+        
+        <div class="food-grid">
+            <div class="card mon-big">
+                <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=600" alt="Wagyu">
+                <div class="card-info">
+                    <h3>Grilled Wagyu Beef Tenderloin</h3>
+                    <p>1.200.000 đ</p>
+                </div>
+            </div>
+
+            <div class="card mon-small">
+                <img src="https://images.unsplash.com/photo-1533777857889-4be7c70b33f7?w=300" alt="Scallops">
+                <div class="card-info">
+                    <h3>Seared Scallops</h3>
+                    <p>320.000 đ</p>
+                </div>
+            </div>
+
+            <div class="card mon-small">
+                <img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=300" alt="Deviled Eggs">
+                <div class="card-info">
+                    <h3>Truffle Deviled Eggs</h3>
+                    <p>180.000 đ</p>
+                </div>
+            </div>
+
+            <div class="card mon-big">
+                <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=600" alt="Lobster">
+                <div class="card-info">
+                    <h3>Lobster Bisque</h3>
+                    <p>420.000 đ</p>
+                </div>
+            </div>
+
+            <div class="card mon-small" style="flex: 1;"> <img src="https://images.unsplash.com/photo-1615141982883-c7ad0e69fd62?w=600" alt="Foie Gras">
+                <div class="card-info">
+                    <h3>Pan-Seared Foie Gras</h3>
+                    <p>580.000 đ</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

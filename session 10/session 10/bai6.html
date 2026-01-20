@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gourmet Insights - Fine Dining Blog</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #f8f9fa;
+            color: #333;
+        }
+
+        header {
+            background-color: #1a1a1a;
+            color: white;
+            padding: 15px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 14px;
+        }
+
+        .main-content {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .highlight-section {
+            display: flex;
+            flex-wrap: wrap; 
+            gap: 20px;
+            margin-bottom: 50px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+        }
+
+        .card img {
+            width: 100%;
+            object-fit: cover;
+        }
+
+        .card-info {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .mon-big {
+            flex: 0 0 calc(60% - 14px);
+        }
+
+        .mon-big img { height: 350px; }
+
+        .mon-small {
+            flex: 0 0 calc(20% - 14px);
+        }
+
+        .mon-small img { height: 200px; }
+
+        .price {
+            color: #b8860b;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        .other-posts {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .post-item {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .post-item h4 { margin: 0; color: #1a1a1a; }
+        .post-item p { margin: 5px 0 0; font-size: 13px; color: #777; }
+
+        footer {
+            background-color: #1a1a1a;
+            color: #888;
+            text-align: center;
+            padding: 30px;
+            margin-top: 50px;
+            font-size: 12px;
+        }
+
+        @media (max-width: 992px) {
+            .mon-big, .mon-small {
+                flex: 0 0 calc(50% - 10px);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .mon-big, .mon-small {
+                flex: 0 0 100%;
+            }
+            header { flex-direction: column; gap: 10px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo"><strong>Gourmet Insights</strong></div>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Posts</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <div class="main-content">
+        
+        <h2>Bài Viết Nổi Bật</h2>
+        <div class="highlight-section">
+            <article class="card mon-big">
+                <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=800" alt="Beef">
+                <div class="card-info">
+                    <h3>Nghệ Thuật Plating Trong Fine Dining</h3>
+                    <p>Khám phá cách các đầu bếp biến món ăn thành tác phẩm nghệ thuật.</p>
+                    <div class="price">Đọc thêm →</div>
+                </div>
+            </article>
+
+            <article class="card mon-small">
+                <img src="https://images.unsplash.com/photo-1533777857889-4be7c70b33f7?w=400" alt="Scallops">
+                <div class="card-info">
+                    <h3>Seared Scallops</h3>
+                    <div class="price">320.000 đ</div>
+                </div>
+            </article>
+
+            <article class="card mon-small">
+                <img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=400" alt="Eggs">
+                <div class="card-info">
+                    <h3>Truffle Eggs</h3>
+                    <div class="price">180.000 đ</div>
+                </div>
+            </article>
+        </div>
+
+        <h2>Các Bài Viết Khác</h2>
+        <div class="other-posts">
+            <div class="post-item">
+                <div>
+                    <h4>Bí Quyết Chọn Nguyên Liệu Cao Cấp</h4>
+                    <p>Từ nấm Truffle đen tới trứng cá tầm, học cách chọn nguyên liệu đúng chuẩn.</p>
+                </div>
+                <span>→</span>
+            </div>
+            <div class="post-item">
+                <div>
+                    <h4>Xu Hướng Ẩm Thực 2026</h4>
+                    <p>Những phong cách plating mới và nguyên liệu đang lên ngôi trong giới Fine Dining.</p>
+                </div>
+                <span>→</span>
+            </div>
+            <div class="post-item">
+                <div>
+                    <h4>Hành Trình Của Một Đầu Bếp Michelin</h4>
+                    <p>Chia sẻ từ các đầu bếp hàng đầu thế giới về con đường tới ngôi sao danh giá.</p>
+                </div>
+                <span>→</span>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        © 2026 Gourmet Insights. All rights reserved.
+    </footer>
+
+</body>
+</html>

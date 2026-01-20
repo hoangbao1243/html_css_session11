@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gourmet Restaurant Portfolio</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+
+        header {
+            background-color: #1a1a1a;
+            color: #fff;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #d4af37;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 0.9rem;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=1200');
+            background-size: cover;
+            background-position: center;
+            height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: #fff;
+            text-align: center;
+        }
+
+        .hero h1 { font-size: 3rem; margin-bottom: 1rem; }
+
+        .btn-menu {
+            background-color: #d4af37;
+            color: #fff;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn-menu:hover { background-color: #b8952e; }
+
+        .section-padding { padding: 60px 5%; }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 2rem;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 3px;
+            background: #d4af37;
+            margin: 10px auto;
+        }
+
+        .featured-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .food-card {
+            flex: 1 1 calc(25% - 20px);
+            min-width: 250px;
+            position: relative;
+            overflow: hidden;
+            border-radius: 12px;
+            height: 300px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .food-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.7);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: #fff;
+            opacity: 0;
+            transition: opacity 0.4s ease;
+            text-align: center;
+            padding: 15px;
+        }
+
+        .food-card:hover img { transform: scale(1.1); }
+        .food-card:hover .overlay { opacity: 1; }
+
+        .overlay h3 { font-size: 1.2rem; }
+        .overlay .price { color: #d4af37; margin-top: 8px; font-weight: bold; }
+
+        .about-section {
+            background-color: #fff;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        footer {
+            background-color: #1a1a1a;
+            color: #888;
+            text-align: center;
+            padding: 30px;
+            font-size: 0.8rem;
+        }
+
+        @media (max-width: 992px) {
+            .food-card { flex: 1 1 calc(50% - 20px); }
+        }
+
+        @media (max-width: 600px) {
+            .food-card { flex: 1 1 100%; }
+            .hero h1 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">GOURMET</div>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Menu</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Tinh Hoa Ẩm Thực</h1>
+        <a href="#" class="btn-menu">Khám Phá Menu</a>
+    </section>
+
+    <section class="section-padding">
+        <h2 class="section-title">Món Ăn Nổi Bật</h2>
+        <div class="featured-grid">
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=500" alt="Steak">
+                <div class="overlay">
+                    <h3>Ribeye Steak</h3>
+                    <p class="price">850.000 đ</p>
+                </div>
+            </div>
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=500" alt="Wellington">
+                <div class="overlay">
+                    <h3>Beef Wellington</h3>
+                    <p class="price">1.200.000 đ</p>
+                </div>
+            </div>
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=500" alt="Lobster">
+                <div class="overlay">
+                    <h3>Grilled Lobster</h3>
+                    <p class="price">980.000 đ</p>
+                </div>
+            </div>
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=500" alt="Cocktail">
+                <div class="overlay">
+                    <h3>Signature Starter</h3>
+                    <p class="price">250.000 đ</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding about-section">
+        <h2 class="section-title">Về Nhà Hàng</h2>
+        <p>Chúng tôi mang đến trải nghiệm Fine Dining đẳng cấp với những nguyên liệu thượng hạng và kỹ thuật chế biến bậc thầy từ các đầu bếp hàng đầu.</p>
+    </section>
+
+    <footer>
+        &copy; 2026 Gourmet Restaurant. All rights reserved.
+    </footer>
+
+</body>
+</html>
